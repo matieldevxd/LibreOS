@@ -1,7 +1,7 @@
 # Términos y condiciones de LibreOS
 
 **Documento preliminar — LibreOS**  
-**Versión del documento:** 1.0  
+**Versión del documento:** 1.1  
 **Última actualización:** 4 de diciembre de 2026
 
 > **Importante:** Este documento es un borrador inicial para el proyecto LibreOS. No constituye asesoría legal ni sustituye una revisión jurídica. Antes de publicar LibreOS para distribución general, el equipo responsable debe revisar estas condiciones y adaptarlas a las leyes aplicables.
@@ -38,7 +38,7 @@ El usuario acepta no utilizar LibreOS para:
 - Intentar acceder sin autorización a cuentas, redes o dispositivos.
 - Suplantar a otras personas o distribuir contenido engañoso.
 - Interferir deliberadamente con el funcionamiento de servicios o dispositivos de terceros.
-- Modificar o alterar computadoras no usadas para este ambito
+- Modificar, alterar o manipular computadoras o dispositivos que no sean de su propiedad o para los que no tenga autorización.
 
 ## 5. Propiedad intelectual y marcas
 
@@ -48,7 +48,7 @@ El permiso para utilizar LibreOS no implica la transferencia de propiedad de sus
 
 Los componentes de terceros conservan sus propios autores, avisos de copyright y licencias.
 
-Si usara los derechos tendrá que darme una acreditación autorizada.
+Quien utilice, reproduzca o adapte elementos protegidos de LibreOS deberá obtener la autorización correspondiente cuando sea necesaria y proporcionar la atribución indicada por el titular. Esta disposición no limita los derechos que concedan las licencias aplicables.
 
 ## 6. Software de terceros y código abierto
 
@@ -68,7 +68,8 @@ Antes de compartir una versión modificada, el usuario debe:
 - Conservar los avisos de autoría y licencia correspondientes.
 - No utilizar las marcas de LibreOS de manera que sugiera una aprobación oficial inexistente.
 - Cumplir las licencias de todos los componentes incluidos.
-- No contener objetos iconos o fondos ofensivos y inapropiados 
+- Evitar incluir iconos, objetos, imágenes o fondos ofensivos, discriminatorios o inapropiados en paquetes, temas o distribuciones que se presenten como oficiales de LibreOS.
+
 ## 8. Actualizaciones y versiones experimentales
 
 LibreOS puede recibir actualizaciones, cambios de interfaz, correcciones, nuevas funciones o retirar características.
@@ -77,7 +78,11 @@ Las versiones alfa, beta, de prueba o experimentales pueden contener errores, pe
 
 Se recomienda realizar copias de seguridad antes de instalar actualizaciones o probar versiones experimentales.
 
-## NO nos hacemos cargo de el componente dañado de computadoras en caso no no cumplir las espeficaicones
+### 8.1. Compatibilidad y posibles daños al equipo
+
+El usuario debe comprobar que su computadora cumple los requisitos y especificaciones técnicas publicados para la versión de LibreOS que desea instalar.
+
+En la medida permitida por la legislación aplicable, el equipo del proyecto no será responsable de problemas de compatibilidad o daños derivados de instalar o ejecutar LibreOS en equipos que no cumplan los requisitos publicados, que tengan componentes defectuosos o que hayan sido modificados de forma no compatible. Esta disposición no excluye garantías ni derechos que legalmente no puedan limitarse.
 
 ## 9. Seguridad y responsabilidad del usuario
 
@@ -105,8 +110,8 @@ Los cambios importantes deben comunicarse de forma clara cuando sea razonablemen
 
 Las preguntas, reportes de errores y avisos relacionados con LibreOS deben enviarse mediante los canales oficiales que el equipo del proyecto publique.
 
-- **Canal oficial:** [https://matieldevxd.github.io/LibreOS/]
-- **Responsable del proyecto:** [FriLabs y Mxtwldz]
+- **Canal oficial:** [https://matieldevxd.github.io/LibreOS/](https://matieldevxd.github.io/LibreOS/)
+- **Responsables del proyecto:** FriLabs y Mxtwldz.
 
 ## 13. Legislación aplicable
 
@@ -115,4 +120,3 @@ La legislación aplicable y el mecanismo para resolver controversias deberán de
 ---
 
 **Fin del documento.**
-
