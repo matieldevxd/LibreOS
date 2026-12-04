@@ -38,6 +38,7 @@ El usuario acepta no utilizar LibreOS para:
 - Intentar acceder sin autorización a cuentas, redes o dispositivos.
 - Suplantar a otras personas o distribuir contenido engañoso.
 - Interferir deliberadamente con el funcionamiento de servicios o dispositivos de terceros.
+- Modificar o alterar computadoras no usadas para este ambito
 
 ## 5. Propiedad intelectual y marcas
 
@@ -46,6 +47,8 @@ El nombre LibreOS, sus logotipos, personajes, diseños, documentación y element
 El permiso para utilizar LibreOS no implica la transferencia de propiedad de sus marcas, logotipos o materiales. No se permite afirmar que una modificación o distribución no oficial es una versión oficial de LibreOS.
 
 Los componentes de terceros conservan sus propios autores, avisos de copyright y licencias.
+
+Si usara los derechos tendrá que darme una acreditación autorizada.
 
 ## 6. Software de terceros y código abierto
 
@@ -65,7 +68,7 @@ Antes de compartir una versión modificada, el usuario debe:
 - Conservar los avisos de autoría y licencia correspondientes.
 - No utilizar las marcas de LibreOS de manera que sugiera una aprobación oficial inexistente.
 - Cumplir las licencias de todos los componentes incluidos.
-
+- No contener objetos iconos o fondos ofensivos y inapropiados 
 ## 8. Actualizaciones y versiones experimentales
 
 LibreOS puede recibir actualizaciones, cambios de interfaz, correcciones, nuevas funciones o retirar características.
@@ -73,6 +76,8 @@ LibreOS puede recibir actualizaciones, cambios de interfaz, correcciones, nuevas
 Las versiones alfa, beta, de prueba o experimentales pueden contener errores, perder compatibilidad o no funcionar como se espera. No deben considerarse adecuadas para información o actividades críticas.
 
 Se recomienda realizar copias de seguridad antes de instalar actualizaciones o probar versiones experimentales.
+
+## NO nos hacemos cargo de el componente dañado de computadoras en caso no no cumplir las espeficaicones
 
 ## 9. Seguridad y responsabilidad del usuario
 
@@ -100,8 +105,8 @@ Los cambios importantes deben comunicarse de forma clara cuando sea razonablemen
 
 Las preguntas, reportes de errores y avisos relacionados con LibreOS deben enviarse mediante los canales oficiales que el equipo del proyecto publique.
 
-- **Canal oficial:** [AGREGAR SITIO WEB, CORREO O REPOSITORIO]
-- **Responsable del proyecto:** [AGREGAR NOMBRE O EQUIPO]
+- **Canal oficial:** [https://matieldevxd.github.io/LibreOS/]
+- **Responsable del proyecto:** [FriLabs y Mxtwldz]
 
 ## 13. Legislación aplicable
 
