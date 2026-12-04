@@ -111,6 +111,3 @@ La legislación aplicable y el mecanismo para resolver controversias deberán de
 
 **Fin del documento.**
 
-*Nota del departamento de asuntos extremadamente serios: si llegaste hasta aquí, te ganaste un premio.*
-
-Never gonna give you up 🎵
