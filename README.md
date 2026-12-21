@@ -56,4 +56,28 @@ El objetivo principal es conseguir que LibreOS Debian Edition avance más allá 
 - Mejorar la estabilidad y confiabilidad del sistema.
 - Continuar probando y evaluando las Builds de desarrollo.
 - Mejorar la experiencia general del usuario.
-- Resolver
+- Resolver problemas técnicos y optimizar componentes existentes.
+- Fortalecer la documentación y organización del proyecto.
+- Preparar la edición para su siguiente etapa de desarrollo.
+
+### Desarrollo y pruebas
+
+El desarrollo y las pruebas continuarán durante todo el plan.
+
+Buscamos mejorar LibreOS mediante evaluaciones continuas, pruebas, comentarios de usuarios y mejoras técnicas.
+
+### Aviso importante
+
+Marzo de 2027 es el periodo objetivo, no una garantía de lanzamiento.
+
+El avance a la siguiente etapa dependerá del progreso real del proyecto, los resultados de las pruebas y la estabilidad general. No priorizaremos una fecha de lanzamiento por encima de la calidad del software.
+
+Los detalles adicionales sobre la planificación interna y las actividades de desarrollo permanecerán privados.
+
+**Gracias por seguir LibreOS y apoyar su desarrollo.**
+
+---
+
+© 2026 FriLabs. All rights reserved.
+
+*LibreOS is developed under FriLabs.*
