@@ -1,17 +1,59 @@
-Español 🇪🇸
----
-🎊LibreOS 2.1 Se acerca!🎊
----
-🌌🙏Lamentamos la falta de interés en este repositorio pero estamos trabajando con un nuevo UI hecha en Kodular .🙏🌌
----
-Si tienes mas interés entra en la rama apk ahí estarán algunas build como la Build Sandiwch que es 2.1 o la 2.0
----
-English 🇬🇧
----
-🎊LibreOS 2.1 is coming soon!🎊
----
-🌌🙏We apologize for the lack of interest in this repository, but we are working on a new UI built with Kodular.🙏🌌
---- 
-👍If you're interested, check out the APK branch. There you'll find builds like the Sandwich build (version 2.1) or the 2.0 build.👍
+# LibreOS - March 27 Plan Announcement
+
+**Organization:** FriLabs  
+**Project:** LibreOS  
+**Announcement date:** December 21, 2026  
+**Target period:** March 2027  
+**Status:** In Planning
+
 ---
 
+## English
+
+### Introducing the March 27 Plan
+
+FriLabs is announcing the **March 27 Plan**, an initiative focused on the continued development and improvement of LibreOS.
+
+The main objective is to move LibreOS Debian Edition beyond its current Alpha stage during March 2027.
+
+### Main objectives
+
+- Improve system stability and reliability.
+- Continue testing and evaluating development builds.
+- Improve the overall user experience.
+- Address technical issues and optimize existing components.
+- Strengthen project documentation and organization.
+- Prepare the edition for its next development stage.
+
+### Development and testing
+
+Development and testing will remain ongoing throughout the plan.
+
+We aim to improve LibreOS through continuous evaluation, testing, feedback, and technical improvements.
+
+### Important notice
+
+March 2027 is the target period, not a guarantee of release.
+
+The next development stage will depend on the project's actual progress, testing results, and overall stability. We will not prioritize a release date over software quality.
+
+Further details about internal planning and development activities will remain private.
+
+**Thank you for following LibreOS and supporting its development.**
+
+---
+
+## Español
+
+### Presentamos el Plan de Marzo 27
+
+FriLabs anuncia oficialmente el **Plan de Marzo 27**, una iniciativa enfocada en continuar el desarrollo y mejorar LibreOS.
+
+El objetivo principal es conseguir que LibreOS Debian Edition avance más allá de su actual etapa Alpha durante marzo de 2027.
+
+### Objetivos principales
+
+- Mejorar la estabilidad y confiabilidad del sistema.
+- Continuar probando y evaluando las Builds de desarrollo.
+- Mejorar la experiencia general del usuario.
+- Resolver
